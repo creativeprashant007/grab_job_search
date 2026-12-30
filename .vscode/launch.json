@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Grab Job \u00b7 Development",
+      "type": "dart",
+      "request": "launch",
+      "toolArgs": [
+        "--dart-define-from-file=env/development.json"
+      ]
+    },
+    {
+      "name": "Grab Job \u00b7 Staging",
+      "type": "dart",
+      "request": "launch",
+      "toolArgs": [
+        "--dart-define-from-file=env/staging.json"
+      ]
+    },
+    {
+      "name": "Grab Job \u00b7 Production",
+      "type": "dart",
+      "request": "launch",
+      "toolArgs": [
+        "--dart-define-from-file=env/production.json"
+      ]
+    }
+  ]
+}

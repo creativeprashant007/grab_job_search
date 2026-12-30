@@ -1,0 +1,7 @@
+{
+  "APP_ENV": "development",
+  "DEMO_MODE": "true",
+  "API_BASE_URL": "https://api.grabjob.example/v1",
+  "GOOGLE_SERVER_CLIENT_ID": "",
+  "GOOGLE_IOS_CLIENT_ID": ""
+}

@@ -1,0 +1,11 @@
+<resources>
+  <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+    <item name="android:windowSplashScreenBackground">#FFFFFF</item>
+    <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_mark</item>
+    <item name="android:windowLightStatusBar">true</item>
+  </style>
+  <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+    <item name="android:windowBackground">#FBFCFF</item>
+    <item name="android:windowLightStatusBar">true</item>
+  </style>
+</resources>

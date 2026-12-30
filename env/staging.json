@@ -1,0 +1,7 @@
+{
+  "APP_ENV": "staging",
+  "DEMO_MODE": "false",
+  "API_BASE_URL": "https://staging-api.grabjob.example/v1",
+  "GOOGLE_SERVER_CLIENT_ID": "",
+  "GOOGLE_IOS_CLIENT_ID": ""
+}

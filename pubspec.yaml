@@ -1,0 +1,49 @@
+name: grab_job_search
+description: Grab Job Search - feature-first Flutter job search workspace
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.35.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  dio: ^5.8.0
+  get_it: ^8.0.3
+  dartz: ^0.10.1
+  equatable: ^2.0.7
+  flutter_secure_storage: ^9.2.4
+  shared_preferences: ^2.5.3
+  file_selector: ^1.0.3
+  permission_handler: ^12.0.0
+  google_sign_in: ^7.2.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/app_icon.png
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: assets/branding/app_icon.png
+    background_color: "#FFFFFF"
+    theme_color: "#075BEA"
